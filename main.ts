@@ -1,3 +1,18 @@
+// Emberwick — The Night of Lanterns
+//
+// A point-and-click adventure in a small town on the one night of the year
+// when paper lanterns are lit and carried through the streets. You play Mira,
+// the town's young lantern-keeper, who wakes to find the three great lanterns
+// dark. To bring the light back she wanders the lanes, talks to the
+// townsfolk, solves the puzzles they set her, and relights each lantern in
+// turn. When the third lantern is lit, the parade can begin and the night is
+// saved.
+//
+// This file is the entrypoint the kit runs. It takes the finished game in
+// game/ and the screenshots in screenshots/ that sit beside it, gives them to
+// the kit's dossier builder, and writes the dossier the kit produces, which
+// describes the entry for scoring.
+
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
